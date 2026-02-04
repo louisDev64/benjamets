@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: bisque;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .Contact{
+        height: 30rem;
+        width: 25rem;
+        border-radius: 10px;
+        background-color: white;
+        box-shadow: 4px 8px 12px black;
+    }
+    #name{
+        border: 2px solid orangered;
+        border-radius: 5px;
+        height: 4rem;
+        width: 70%;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-top: 4rem;
+        
+    }
+    #email{
+        border: 2px solid orangered;
+        border-radius: 5px;
+        width: 70%;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-top: 2rem;
+         height: 4rem;
+    }
+    #Prenom{
+        border: 2px solid orangered;
+        border-radius: 5px;
+        width: 70%;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-top: 2rem;
+         height: 4rem;
+    }
+    .form-group{
+        font-weight: 900;
+    }
+    .uu{
+        margin-left: -1rem;
+    }
+    .send{
+        margin-top: 1rem;
+        background-color: rgb(238, 255, 0);
+        height: 2rem;
+        width: 6rem;
+        color: black;
+        font-weight: 900;
+        border: 2px solid rgb(255, 0, 0);
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.5s;
+    }
+    .send:hover{
+        background-color: rgb(84, 255, 4);
+        border: 2px solid rgb(255, 0, 0);
+        transform: translateY(-0.5rem);
+    }
+    .bontac-info{
+        margin-top: 1rem;
+        text-align: center;
+        font-weight: bold;
+    }
+    .nous{
+        animation: cool 3s linear;
+        position: relative;
+        top: 3rem;
+        color: orangered;
+    }
+    @keyframes cool{
+        0%{
+            opacity: 0;
+            position: relative;
+            top: -1rem;
+        }
+        100%{
+            opacity: 100%;
+            position: relative;
+            top: 3rem;
+        }
+    }
+</style>
+<body>
+    
+    <section class="Contact">
+        <h1 class="nous">Contactez-nous</h1>
+        <form action="">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="Prenom" class="uu">Prenom</label>
+                <input type="Prenom" id="Prenom" name="Prenom" required>
+            </div>
+            <button type="submit" class="send">Envoyer</button>
+        </form>
+        <div class="bontac-info">
+            <p>Adresse:Cotonou,Bénin</p>
+            <p>Téléphone:+299 01 55 73 28 68</p>
+            <p>Réseau sociaux
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+            </p>
+        </div>
+    </section>
+</body>
+</html>
